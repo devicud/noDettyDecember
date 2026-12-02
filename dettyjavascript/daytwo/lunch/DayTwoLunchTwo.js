@@ -8,7 +8,7 @@ while (guess !== fixedNumber) {
   } else if (guess < fixedNumber) {
     console.log("Too low");
   } 
-   let guess = Number(prompt("Guess a number: "))
+    guess = Number(prompt("Guess a number: "))
 }
 console.log("Correct! You guessed it");
 

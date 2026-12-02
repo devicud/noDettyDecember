@@ -6,7 +6,7 @@ while guess != fixed_number:
         print("Too high!!!")
     elif guess < fixed_number:
         print("Too low!!!")
-	guess = int(input("Guess a lucky number: "))
+    guess = int(input("Guess a lucky number: "))
 print("Congratulations!! You guessed the correct number!")
         
         
