@@ -30,6 +30,8 @@ import java.util.Scanner;
 						break;
 					case 4: System.out.println("\nExiting Application...");
 						break;
+					default: System.out.println("\nInvalid input");
+						break;
 				} 
 			}
 		}

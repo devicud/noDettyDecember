@@ -12,11 +12,7 @@ public class DayTwoLunchOne{
 		}
 		if (primeCounter == 2){
 			System.out.println("It is a prime number");
-		}
-		else{
-			System.out.println("It is not a prime number");
-		}
-		System.out.println("The prime numbers from 1 to " + number + " are:");
+			System.out.println("The prime numbers from 1 to " + number + " are:");
 		for (int counter = 1; counter <= number; counter++){
 		primeCounter = 0;
 		for (int factor = 1; factor<= counter; factor++){
@@ -29,5 +25,10 @@ public class DayTwoLunchOne{
 			System.out.println(counter);
 		}
 		}
+		}
+		else{
+			System.out.println("It is not a prime number");
+		}
+		
 	}
 }
