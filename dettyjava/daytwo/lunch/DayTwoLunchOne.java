@@ -16,5 +16,18 @@ public class DayTwoLunchOne{
 		else{
 			System.out.println("It is not a prime number");
 		}
+		System.out.println("The prime numbers from 1 to " + number + " are:");
+		for (int counter = 1; counter <= number; counter++){
+		primeCounter = 0;
+		for (int factor = 1; factor<= counter; factor++){
+			if(counter%factor == 0){
+			primeCounter++;
+			}
+			
+		}
+		if (primeCounter == 2){
+			System.out.println(counter);
+		}
+		}
 	}
 }

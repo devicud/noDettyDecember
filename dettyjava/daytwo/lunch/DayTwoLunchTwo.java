@@ -3,7 +3,7 @@ import java.util.Scanner;
 		public static void main (String [] args){
 			Scanner input = new Scanner (System.in);
 			int fixedNumber = 78;
-			System.out.print("Guess a lucky number from 1 to 1000: ");
+			System.out.print("Guess a lucky number: ");
 			int number = input.nextInt();
 			while (number!= fixedNumber){
 				if (number>fixedNumber){
