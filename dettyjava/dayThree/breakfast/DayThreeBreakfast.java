@@ -12,7 +12,6 @@ public class DayThreeBreakfast{
 				
 			}
 		}
-		//System.out.print(Arrays.toString(array));
 		String [] newArray = new String [counter];
 		String word = "";
 		counter = 0;
