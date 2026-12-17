@@ -8,21 +8,6 @@ public class asteriks{
 		int newIndex = 0;
 		int [] array = new int[counter];
 		
-	/*	System.out.print("Enter number (Enter '22' to end): ");
-		int number = input.nextInt();
-		
-	  if (number<0 || number>15){
-		  System.out.println("Invalid input");
-		}
-		else {
-		array[index] = number;
-		}
-		
-    int[] array2 = new int [array.length];
-    
-    array2 = array;
-		index++;*/
-		
 		while (true){
 		  System.out.print("Enter number (Enter '22' to end): ");
 		  int number = input.nextInt();
@@ -42,8 +27,7 @@ public class asteriks{
 		  	if (newIndex==array2.length){
 		  	  array[newIndex] = number;
 		  	}
-		  	//index++;
-		  	}
+		  }
 		}
 		
 		int index3 = 0;

@@ -15,7 +15,7 @@ public class SortingArrays{
 		}
 		return array;
 	}
-	public static int[] mergeArray(int [] firstArray,int[] secondArray){
+	public int[] mergeArray(int [] firstArray,int[] secondArray){
 		 firstArray = sortArray(firstArray);
 		 secondArray = sortArray(secondArray);
 		int [] newArray = new int [firstArray.length + secondArray.length];
@@ -34,10 +34,11 @@ public class SortingArrays{
 	
 	}
 	
-	public static void main(String [] args){
-		int[] array = {1,3,5,4,2};
-		int [] array2 = {4,5,2,6,7,3};
+	/*public static void main(String [] args){
+		int[] array = {5,6,7,8,9,10};
+		int [] array2 = {1,2,3,4};
 		System.out.println(Arrays.toString(mergeArray(array,array2)));
 	}
+	*/
 	
 }
