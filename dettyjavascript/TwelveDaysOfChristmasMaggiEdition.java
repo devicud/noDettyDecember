@@ -1,6 +1,6 @@
 const prompt = require("prompt-sync")();
 days = prompt("Enter Number of days (1-12): ")
-while (days>12||days<1){
+while (days>12||days<1||isNaN(days)){
 	    console.log("Invalid Input");
         days = prompt("Enter Number of days (1-12): ")
 	  }
