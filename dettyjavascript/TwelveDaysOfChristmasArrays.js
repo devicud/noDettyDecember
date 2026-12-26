@@ -15,4 +15,3 @@ for (daysCounter = 0; daysCounter < 12; daysCounter++) {
 
     console.log("_____________________________________________");
 }
-
